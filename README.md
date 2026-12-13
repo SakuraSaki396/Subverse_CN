@@ -76,11 +76,11 @@
 有些设备打不开安装器，或者安装器被杀软/权限拦住，可以直接替换 pak 文件。这个方式不需要 .NET，也不会写备份目录。
 
 1. **完全退出游戏**，包括后台的 `Subverse.exe` / `Subverse-Win64-Shipping.exe`。
-2. 从 GitHub Release 的附件里下载两个 pak：
+2. 从项目主页的下载入口获取两个 pak：
    - `pakchunk0_t0-WindowsNoEditor.pak`（约 3.9 MB，正文文本）
    - `pakchunk0_t1-WindowsNoEditor.pak`（约 228 KB，按键名条）
 
-   这两个 pak 是单独发布的，不在安装器压缩包里。
+   这两个 pak 单独在主页面提供下载，不在安装器压缩包里，也不放在 Release 附件里。
 3. 找到游戏根目录，也就是能看到 `Subverse.exe` 的那一层：
    - Steam：库 → 右键 Subverse → 管理 → 浏览本地文件。
    - 免安装版：解压后的游戏文件夹。
